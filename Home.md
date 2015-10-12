@@ -2,7 +2,7 @@ Welcome to the laguna wiki!
 
 Laguna is a transparent caching control plane providing IP/MPLS traffic monitoring & analysis, cache definition management & traffic matching.
 
-Laguna is part of an open source transparent caching solution, consisting of the following open source projects:
+The overall open source transparent caching solution consists of the following open source projects:
 
 ## Laguna ##
 - An open source transparent caching control plane providing traffic monitoring and analysis, policy management and profile matching, and a content caching decision engine
